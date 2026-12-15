@@ -89,6 +89,10 @@ SIComp/
 │           └── ...
 ```
 
+### Training list note
+
+The training configuration lists are not deduplicated. They contain 277 list entries in total, corresponding to 272 unique setups. In `src/python/configs/SIComp_datasets_lists.py`, five setups appear twice: `defective_wall/pos2`, `defective_wall/pos3`, `Graffiti/pos1`, `Graffiti/pos2`, and `Mirror/pos1`. In `src/python/configs/IVPCNet_datasets_lists.py`, `Mirror/pos1` appears twice. These duplicated entries occur only in the training lists; the held-out validation list (`Validate_lists`) contains no duplicated entries.
+
 ## How to reproduce the paper results
 
 ### Step 1: Prepare checkpoints

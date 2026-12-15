@@ -118,6 +118,9 @@ SIComp_dataset1_lists = [
 
 # SIComp_dataset2_root = r'../../../data/SIComp_train_dataset2'
 SIComp_dataset2_root = r'H:/mnt/data/lihaibo/data/SIComp_train_dataset2'
+# NOTE: This training list is not deduplicated. It contains 40 entries for 35 unique
+# setups: defective_wall/pos2, defective_wall/pos3, Graffiti/pos1, Graffiti/pos2 and
+# Mirror/pos1 each appear twice. The validation list (Validate_lists) has no duplicates.
 SIComp_dataset2_lists = [
     r"setups/Blue_iron_gate/pos1",
     r"setups/Blue_iron_gate/pos2",
