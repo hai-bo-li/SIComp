@@ -89,9 +89,9 @@ SIComp/
 │           └── ...
 ```
 
-### Training list note
+### Training setups
 
-The training configuration lists are not deduplicated. They contain 277 list entries in total, corresponding to 272 unique setups. In `src/python/configs/SIComp_datasets_lists.py`, five setups appear twice: `defective_wall/pos2`, `defective_wall/pos3`, `Graffiti/pos1`, `Graffiti/pos2`, and `Mirror/pos1`. In `src/python/configs/IVPCNet_datasets_lists.py`, `Mirror/pos1` appears twice. These duplicated entries occur only in the training lists; the held-out validation list (`Validate_lists`) contains no duplicated entries.
+Training (IVPCNet pre-training and SIComp fine-tuning) employs 272 unique setups. Five of them — `defective_wall/pos2`, `defective_wall/pos3`, `Graffiti/pos1`, `Graffiti/pos2`, and `Mirror/pos1` — are intentionally included twice in the fine-tuning training list (`src/python/configs/SIComp_datasets_lists.py`); `Mirror/pos1` is intentionally included twice in the pre-training list (`src/python/configs/IVPCNet_datasets_lists.py`). The reason is that only a limited number of captures could be acquired for these surface–pose combinations, and the repeated entries raise their sampling weight during training.
 
 ## How to reproduce the paper results
 
